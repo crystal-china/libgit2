@@ -9,7 +9,7 @@ def capture(cmd, params)
     stderr = IO::Memory.new
     res = Process.new(cmd, params, output: stdout, error: stderr).wait
 
-    return stdout.to_s, stderr.to_s, res.exit_status / 256
+    return stdout.to_s, stderr.to_s, res.exit_code
   end
 
 describe "examples" do
