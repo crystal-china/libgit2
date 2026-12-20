@@ -6,6 +6,8 @@ Maintained by Crystal China, originally forked from [smacker/libgit2.cr](https:/
 
 ## Installation
 
+Requires native libgit2 >= 1.7.0 and < 2.0.0, its development files, and pkg-config.
+
 Add this to your application's `shard.yml`:
 
 ```yaml

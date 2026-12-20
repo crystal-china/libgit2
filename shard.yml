@@ -10,6 +10,6 @@ description: |
   libgit2 bindings for crystal-lang
 
 libraries:
-  libgit2: ~> 0.27
+  libgit2: ~> 1.7
 
 license: MIT
