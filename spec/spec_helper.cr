@@ -1,6 +1,6 @@
 require "spec"
 require "file_utils"
-require "../src/git"
+require "../src/libgit2"
 
 module FixtureRepo
   TEST_DIR            = __DIR__

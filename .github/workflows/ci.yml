@@ -44,22 +44,22 @@ jobs:
       - name: Check out source code
         uses: actions/checkout@v2
         with:
-          path: libgit2.cr
+          path: libgit2
 
       - name: Install submodules for testing
         run: |
-          cd libgit2.cr
+          cd libgit2
           git submodule init
           git submodule update
 
       - name: Run tests
         run: |
-          cd libgit2.cr
+          cd libgit2
           crystal spec
           #crystal spec --order=random
 
       - name: Examples
         run: |
-          cd libgit2.cr
+          cd libgit2
           crystal run examples/log.cr -- .
 

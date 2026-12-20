@@ -1,5 +1,5 @@
 require "option_parser"
-require "../src/git"
+require "../src/libgit2"
 
 repo_path = ""
 show_log_size = false

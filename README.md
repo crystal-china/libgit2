@@ -1,6 +1,8 @@
-# libgit2.cr
+# libgit2
 
-Crystal-lang binding to [libgit2](https://libgit2.org) with inteface similar to [rugged](https://github.com/libgit2/rugged/).
+Crystal bindings to [libgit2](https://libgit2.org), with an interface similar to [Rugged](https://github.com/libgit2/rugged/).
+
+Maintained by Crystal China, originally forked from [smacker/libgit2.cr](https://github.com/smacker/libgit2.cr).
 
 ## Installation
 
@@ -8,15 +10,17 @@ Add this to your application's `shard.yml`:
 
 ```yaml
 dependencies:
-  git:
-    github: smacker/libgit2.cr
+  libgit2:
+    github: crystal-china/libgit2
 ```
 
 ## Usage
 
 ```crystal
-require "git"
+require "libgit2"
 ```
+
+The shard name and require path are `libgit2`; the API namespace remains `Git`.
 
 Compare two strings without a repository or temporary files:
 
@@ -269,11 +273,16 @@ Strings are compared line by line using libgit2's default options.
 
 ## Development
 
-TODO: Write development instructions here
+Install Crystal, the libgit2 development files, and pkg-config. Then initialize the test fixtures and run the tests:
+
+```bash
+git submodule update --init
+crystal spec
+```
 
 ## Contributing
 
-1. Fork it (<https://github.com/smacker/libgit2/fork>)
+1. Fork it (<https://github.com/crystal-china/libgit2/fork>)
 2. Pull the repositories needed for the tests `git submodule init && git submodule update`
 3. Create your feature branch (`git checkout -b my-new-feature`)
 4. Test the code `crystal spec`
@@ -283,4 +292,5 @@ TODO: Write development instructions here
 
 ## Contributors
 
-- [smacker](https://github.com/smacker) Maxim Sukharev - creator, maintainer
+- [smacker](https://github.com/smacker) Maxim Sukharev - original creator
+- [zw963](https://github.com/zw963) Billy Zheng - fork maintainer

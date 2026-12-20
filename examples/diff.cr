@@ -1,4 +1,4 @@
-require "../src/git"
+require "../src/libgit2"
 if ARGV.size != 3
   puts "Usage: #{PROGRAM_NAME} PATH_TO_REPO SHA1 SHA2"
   exit 1
